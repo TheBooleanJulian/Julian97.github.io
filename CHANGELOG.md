@@ -1,15 +1,16 @@
 # Changelog
 
-## v1.0.0
+## 2026-12-10: archived
 
-### Added or Changed
-- Added this changelog :)
-- Fixed typos in both templates
-- Back to top links
-- Added more "Built With" frameworks/libraries
-- Changed table of contents to start collapsed
-- Added checkboxes for major features on roadmap
+- Replaced the leftover Best-README-Template README, changelog, licence and images with docs for this site.
+- Removed the Bethany theme's download readme and changelog (credit moved to the README).
+- Added an "archived" notice to `index.html`.
+- Added `wrangler.jsonc` and `.assetsignore` to serve an archive copy on Cloudflare Workers at `julian97.thebooleanjulian.dev`.
 
-### Removed
+## 2023-05-12: last content update
 
-- Some packages/libraries from acknowledgements I no longer use
+- Portfolio and testimonial image updates.
+
+## 2022-05-17: first version
+
+- Imported the Bethany Bootstrap theme and customised it into a photography and design portfolio.
