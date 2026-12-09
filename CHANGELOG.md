@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10: Pages off, placeholders removed
+
+- Removed the theme's two placeholder testimonials (commented out, never shown) and their images.
+- Switched off GitHub Pages; the Workers copy is the only one served.
+
 ## 2026-12-10: archived
 
 - Replaced the leftover Best-README-Template README, changelog, licence and images with docs for this site.

@@ -18,7 +18,7 @@ A one-page portfolio for my freelance photography and design work:
 - **Clients**: NUS Formula SAE, NUS Political Association, Proform Basketball, Tanaka Optical SG, Wah So Shiok and others
 - **Testimonials, Team, Contact**
 
-It was built on the free [Bethany](https://bootstrapmade.com/bethany-free-onepage-bootstrap-theme/) Bootstrap 5 theme by BootstrapMade and served by GitHub Pages. The content is unchanged from the last update in May 2023. The archive copy adds only a small "archived" notice.
+It was built on the free [Bethany](https://bootstrapmade.com/bethany-free-onepage-bootstrap-theme/) Bootstrap 5 theme by BootstrapMade and served by GitHub Pages until 2026-12-10. The content is unchanged from the last update in May 2023. The archive copy adds only a small "archived" notice, and two leftover placeholder testimonials from the theme were removed from the source.
 
 ## Status
 
@@ -47,7 +47,7 @@ python -m http.server 8000
 ## Hosting
 
 - **Cloudflare Workers** (static assets, no Worker code): `julian97.thebooleanjulian.dev`. Deploy by hand with `npx wrangler deploy` from a clone; nothing deploys automatically.
-- **GitHub Pages** from `master` still serves the original at `thebooleanjulian.dev/Julian97.github.io/`.
+- **GitHub Pages** is switched off (it served the original at `thebooleanjulian.dev/Julian97.github.io/` until 2026-12-10).
 
 ## Credits and licence
 
